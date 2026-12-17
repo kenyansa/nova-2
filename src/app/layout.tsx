@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import '@fontsource-variable/montserrat/wght.css';
 import '@/styles/globals.css';
 import { AppShell } from '@/components/layout/app-shell';
+import { RegisterServiceWorker } from '@/components/pwa/register-service-worker';
 import { getReadiness } from '@/features/readiness/services/get-readiness';
 
 export const metadata: Metadata = {
@@ -22,6 +23,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
     <html lang="en-KE" data-scroll-behavior="smooth">
       <body>
         <AppShell learner={learner}>{children}</AppShell>
+        <RegisterServiceWorker />
       </body>
     </html>
   );
