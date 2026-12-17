@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Structure and text */
+  --color-navy: #123061;
+  --color-navy-deep: #0c2349;
+  --color-navy-line: #3a5688;
+  --color-ink: #14233d;
+  --color-ink-soft: #4d5d78;
+  --color-on-navy-soft: #b9c9e4;
+
+  /* Surfaces */
+  --color-surface: #ffffff;
+  --color-canvas: #f3f6fb;
+  --color-line: #d5deeb;
+  --color-track: #e4eaf4;
+
+  /* The overall score and the main next step */
+  --color-sun: #fdb913;
+  --color-sun-deep: #f2a900;
+
+  /* One meaning each: strongest area, area to focus on, everything else */
+  --color-strength: #3a8f2f;
+  --color-strength-ink: #2c6e22;
+  --color-strength-soft: #e8f4e5;
+  --color-focus: #d96a0b;
+  --color-focus-ink: #9a4706;
+  --color-focus-soft: #fdeedd;
+  --color-neutral: #1c75b8;
+  --color-neutral-ink: #15598c;
+  --color-neutral-soft: #e5f0f9;
+
+  --radius-panel: 1.25rem;
+
+  --animate-fill-bar: fill-bar 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fill-hexagon: fill-hexagon 1000ms cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes fill-bar {
+    from {
+      transform: scaleX(0);
+    }
+  }
+
+  @keyframes fill-hexagon {
+    from {
+      stroke-dasharray: 0 100;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button,
+  summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-neutral);
+    outline-offset: 3px;
+  }
+
+  /* Blue does not stand out on navy, so focus turns yellow there. */
+  .bg-navy :focus-visible {
+    outline-color: var(--color-sun);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after,
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility hexagon {
+  clip-path: polygon(50% 0%, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%);
+}
