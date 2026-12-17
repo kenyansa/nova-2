@@ -1,0 +1,114 @@
+[
+  {
+    "id": "pitch-in-60-seconds",
+    "skillId": "entrepreneurship",
+    "topicId": "pitching",
+    "title": "Pitch an idea in 60 seconds",
+    "format": "in_person",
+    "minutes": 20,
+    "points": 4,
+    "steps": [
+      "Pick one problem you notice at school or at home.",
+      "Write one sentence each for the problem, your idea and who it helps.",
+      "Say it out loud to a friend in under a minute, then ask what was unclear."
+    ]
+  },
+  {
+    "id": "ask-five-people",
+    "skillId": "entrepreneurship",
+    "topicId": "testing_ideas",
+    "title": "Test an idea with five people",
+    "format": "in_person",
+    "minutes": 45,
+    "points": 4,
+    "steps": [
+      "Write three questions about the problem, not about your idea.",
+      "Ask five people who have that problem, and note their exact words.",
+      "Decide what you would keep, change or drop."
+    ]
+  },
+  {
+    "id": "write-first-cv",
+    "skillId": "career_skills",
+    "topicId": "cv_applications",
+    "title": "Write your first one-page CV",
+    "format": "online",
+    "minutes": 40,
+    "points": 4,
+    "steps": [
+      "List your clubs, projects, roles and anything you have helped to run.",
+      "Choose the five that show what you can do, and add one result for each.",
+      "Ask a teacher or mentor to read it and suggest one change."
+    ]
+  },
+  {
+    "id": "practise-interview",
+    "skillId": "career_skills",
+    "topicId": "interviews",
+    "title": "Practise a short interview",
+    "format": "coach",
+    "minutes": 20,
+    "points": 3,
+    "steps": [
+      "Prepare a one-minute answer to “Tell me about yourself”.",
+      "Answer three practice questions from your Success Coach.",
+      "Write down one answer you would improve next time."
+    ]
+  },
+  {
+    "id": "shortlist-courses",
+    "skillId": "career_skills",
+    "topicId": "exploring_careers",
+    "title": "Shortlist three KUCCPS courses",
+    "format": "online",
+    "minutes": 30,
+    "points": 2,
+    "steps": [
+      "Open the KUCCPS portal and search for a subject you enjoy.",
+      "Save three courses and check the cluster subjects each one needs.",
+      "Compare them with your current subjects and note any gaps."
+    ]
+  },
+  {
+    "id": "track-spending",
+    "skillId": "life_skills",
+    "topicId": "managing_money",
+    "title": "Track your spending for a week",
+    "format": "online",
+    "minutes": 15,
+    "points": 3,
+    "steps": [
+      "Write down every shilling you spend for seven days, cash and M-Pesa.",
+      "Group it into needs, wants and savings.",
+      "Choose one amount to move into savings next week."
+    ]
+  },
+  {
+    "id": "plan-your-week",
+    "skillId": "life_skills",
+    "topicId": "planning_time",
+    "title": "Plan your week on Sunday",
+    "format": "online",
+    "minutes": 15,
+    "points": 2,
+    "steps": [
+      "Block out school, chores and rest first.",
+      "Add two study sessions and one thing you enjoy.",
+      "On Friday, check what worked and change one thing."
+    ]
+  },
+  {
+    "id": "timed-past-paper",
+    "skillId": "academics",
+    "topicId": "exam_preparation",
+    "title": "Do one past paper under exam time",
+    "format": "online",
+    "minutes": 90,
+    "points": 2,
+    "steps": [
+      "Choose a paper from your hardest subject and set a timer.",
+      "Mark it yourself with the marking scheme.",
+      "Redo only the questions you lost marks on."
+    ]
+  }
+]
