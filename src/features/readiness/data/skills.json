@@ -1,0 +1,46 @@
+[
+  {
+    "id": "academics",
+    "name": "Academics",
+    "description": "How well your subjects and study habits are setting you up for what comes next.",
+    "whyItMatters": "Your results decide which university and college courses are open to you.",
+    "topics": [
+      { "id": "subject_grades", "name": "Subject grades" },
+      { "id": "study_habits", "name": "Study habits" },
+      { "id": "exam_preparation", "name": "Exam preparation" }
+    ]
+  },
+  {
+    "id": "career_skills",
+    "name": "Career skills",
+    "description": "How ready you are to choose a path, apply for it and speak about yourself.",
+    "whyItMatters": "Knowing your options early makes course and job choices far less stressful.",
+    "topics": [
+      { "id": "exploring_careers", "name": "Exploring careers" },
+      { "id": "cv_applications", "name": "CV and applications" },
+      { "id": "interviews", "name": "Interviews" }
+    ]
+  },
+  {
+    "id": "life_skills",
+    "name": "Life skills",
+    "description": "How you manage your money, your time and your wellbeing day to day.",
+    "whyItMatters": "After school, nobody sets your timetable or your budget for you.",
+    "topics": [
+      { "id": "managing_money", "name": "Managing money" },
+      { "id": "planning_time", "name": "Planning your time" },
+      { "id": "wellbeing", "name": "Wellbeing" }
+    ]
+  },
+  {
+    "id": "entrepreneurship",
+    "name": "Entrepreneurship",
+    "description": "How you spot problems, try out ideas and get other people behind them.",
+    "whyItMatters": "Turning an idea into action helps in any job, not only in your own business.",
+    "topics": [
+      { "id": "spotting_problems", "name": "Spotting problems" },
+      { "id": "testing_ideas", "name": "Testing ideas" },
+      { "id": "pitching", "name": "Pitching" }
+    ]
+  }
+]

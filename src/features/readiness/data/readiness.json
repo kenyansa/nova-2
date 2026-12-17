@@ -1,0 +1,51 @@
+{
+  "learner": {
+    "id": "learner_001",
+    "firstName": "Amani",
+    "lastName": "Kariuki",
+    "grade": 11
+  },
+  "checkIns": [
+    {
+      "term": "Term 1",
+      "scores": {
+        "academics": 72,
+        "career_skills": 48,
+        "life_skills": 64,
+        "entrepreneurship": 44
+      }
+    },
+    {
+      "term": "Term 2",
+      "scores": {
+        "academics": 76,
+        "career_skills": 52,
+        "life_skills": 68,
+        "entrepreneurship": 44
+      }
+    },
+    {
+      "term": "Term 3",
+      "scores": {
+        "academics": 80,
+        "career_skills": 60,
+        "life_skills": 70,
+        "entrepreneurship": 50
+      }
+    }
+  ],
+  "topicScores": {
+    "subject_grades": 84,
+    "study_habits": 78,
+    "exam_preparation": 78,
+    "exploring_careers": 70,
+    "cv_applications": 48,
+    "interviews": 62,
+    "managing_money": 62,
+    "planning_time": 70,
+    "wellbeing": 78,
+    "spotting_problems": 64,
+    "testing_ideas": 46,
+    "pitching": 40
+  }
+}
